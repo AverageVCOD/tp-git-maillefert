@@ -1,1 +1,2 @@
-print("Bonjour, je suis Lancelot")
+print("Привет, я Ланцелот")
+print("И я в VCOD")
